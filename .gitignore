@@ -1,0 +1,15 @@
+.venv/
+venv/
+env/
+build/
+dist/
+Output/
+*.spec
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.idea/
+.vscode/
+.converter_settings.json
+*.exe

@@ -1,0 +1,10 @@
+pdf2docx
+python-docx
+reportlab
+Pillow
+pdfplumber
+openpyxl
+PyMuPDF
+python-pptx
+xhtml2pdf
+markdown
